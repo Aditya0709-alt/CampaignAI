@@ -76,7 +76,8 @@ CampaignAI is a **multi-agent AI simulation platform** for marketing teams. It b
 
 ### Technical Flow
 
-<img width="881" height="437" alt="Screenshot 2026-05-03 at 7 08 52 PM" src="https://github.com/user-attachments/assets/b81f8485-bec2-4fc3-8aca-37bd963dd217" />
+<img width="1420" height="704" alt="image" src="https://github.com/user-attachments/assets/395d93c0-74c6-434a-9e6f-8472dd7d7be0" />
+
 
 
 
